@@ -1,0 +1,78 @@
+<svg width="900" height="260" viewBox="0 0 900 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skBg" x1="0" y1="0" x2="900" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060d0a"/>
+      <stop offset="100%" stop-color="#0a1612"/>
+    </linearGradient>
+    <linearGradient id="barLime" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="100%" stop-color="#c8ff2e"/>
+    </linearGradient>
+    <clipPath id="skClip">
+      <rect x="1.5" y="1.5" width="897" height="257" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes fillBar {
+      0% { transform: scaleX(0); }
+      100% { transform: scaleX(1); }
+    }
+    @keyframes glowPulse {
+      0%, 100% { opacity: 0.78; }
+      50% { opacity: 1; }
+    }
+    .b1 { transform-origin: 36px 96px; animation: fillBar 1.2s ease-out forwards, glowPulse 3s ease-in-out infinite 1.2s; }
+    .b2 { transform-origin: 36px 156px; animation: fillBar 1.35s ease-out forwards, glowPulse 3s ease-in-out infinite 1.5s; }
+    .b3 { transform-origin: 36px 216px; animation: fillBar 1.5s ease-out forwards, glowPulse 3s ease-in-out infinite 1.8s; }
+    .b4 { transform-origin: 472px 96px; animation: fillBar 1.25s ease-out forwards, glowPulse 3s ease-in-out infinite 1.3s; }
+    .b5 { transform-origin: 472px 156px; animation: fillBar 1.4s ease-out forwards, glowPulse 3s ease-in-out infinite 1.6s; }
+    .b6 { transform-origin: 472px 216px; animation: fillBar 1.55s ease-out forwards, glowPulse 3s ease-in-out infinite 1.9s; }
+  </style>
+
+  <g clip-path="url(#skClip)">
+    <rect width="900" height="260" fill="url(#skBg)"/>
+
+    <!-- Header -->
+    <text x="36" y="42" fill="#c8ff2e" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" letter-spacing="1.5">// CORE ENGINEERING ARSENAL</text>
+    <line x1="36" y1="54" x2="864" y2="54" stroke="#1f3a2e" stroke-width="1"/>
+
+    <!-- Left Column -->
+    <g font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="600">
+      <text x="36" y="84" fill="#f4f2eb">Next.js / React / TypeScript</text>
+      <text x="424" y="84" text-anchor="end" fill="#c8ff2e" font-family="monospace">96%</text>
+      <rect x="36" y="92" width="388" height="9" rx="4.5" fill="#11221b"/>
+      <rect class="b1" x="36" y="92" width="372" height="9" rx="4.5" fill="url(#barLime)"/>
+
+      <text x="36" y="144" fill="#f4f2eb">React Native (iOS &amp; Android)</text>
+      <text x="424" y="144" text-anchor="end" fill="#5eead4" font-family="monospace">92%</text>
+      <rect x="36" y="152" width="388" height="9" rx="4.5" fill="#11221b"/>
+      <rect class="b2" x="36" y="152" width="356" height="9" rx="4.5" fill="url(#barLime)"/>
+
+      <text x="36" y="204" fill="#f4f2eb">Tailwind CSS &amp; Figma UI/UX</text>
+      <text x="424" y="204" text-anchor="end" fill="#c8ff2e" font-family="monospace">97%</text>
+      <rect x="36" y="212" width="388" height="9" rx="4.5" fill="#11221b"/>
+      <rect class="b3" x="36" y="212" width="376" height="9" rx="4.5" fill="url(#barLime)"/>
+    </g>
+
+    <!-- Right Column -->
+    <g font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="600">
+      <text x="472" y="84" fill="#f4f2eb">Node.js / Express / REST APIs</text>
+      <text x="860" y="84" text-anchor="end" fill="#5eead4" font-family="monospace">94%</text>
+      <rect x="472" y="92" width="388" height="9" rx="4.5" fill="#11221b"/>
+      <rect class="b4" x="472" y="92" width="364" height="9" rx="4.5" fill="url(#barLime)"/>
+
+      <text x="472" y="144" fill="#f4f2eb">MongoDB / PostgreSQL / Firebase</text>
+      <text x="860" y="144" text-anchor="end" fill="#c8ff2e" font-family="monospace">92%</text>
+      <rect x="472" y="152" width="388" height="9" rx="4.5" fill="#11221b"/>
+      <rect class="b5" x="472" y="152" width="356" height="9" rx="4.5" fill="url(#barLime)"/>
+
+      <text x="472" y="204" fill="#f4f2eb">Google Gemini AI / LLMs / Automation</text>
+      <text x="860" y="204" text-anchor="end" fill="#5eead4" font-family="monospace">92%</text>
+      <rect x="472" y="212" width="388" height="9" rx="4.5" fill="#11221b"/>
+      <rect class="b6" x="472" y="212" width="356" height="9" rx="4.5" fill="url(#barLime)"/>
+    </g>
+  </g>
+
+  <rect x="1.5" y="1.5" width="897" height="257" rx="16" stroke="#1f3a2e" stroke-width="1.5"/>
+</svg>
