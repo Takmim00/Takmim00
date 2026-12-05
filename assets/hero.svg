@@ -1,1 +1,143 @@
 
+<svg width="900" height="270" viewBox="0 0 900 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050a08"/>
+      <stop offset="50%" stop-color="#091612"/>
+      <stop offset="100%" stop-color="#060f0c"/>
+    </linearGradient>
+    <linearGradient id="limeGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c8ff2e"/>
+      <stop offset="50%" stop-color="#5eead4"/>
+      <stop offset="100%" stop-color="#c8ff2e"/>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c8ff2e" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#c8ff2e" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#c8ff2e" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c8ff2e" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#c8ff2e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#5eead4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#c8ff2e" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="896" height="266" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes floatSlow {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(16px, -12px); }
+    }
+    @keyframes floatAlt {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(-18px, 14px); }
+    }
+    @keyframes scanMove {
+      0% { transform: translateX(-320px); }
+      100% { transform: translateX(1000px); }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(1.45); }
+    }
+    @keyframes lineDraw {
+      0% { stroke-dashoffset: 360; opacity: 0.4; }
+      50% { stroke-dashoffset: 0; opacity: 1; }
+      100% { stroke-dashoffset: -360; opacity: 0.4; }
+    }
+    @keyframes orbitSpin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    @keyframes fadeFloat {
+      0%, 100% { opacity: 0.35; transform: translateY(0px); }
+      50% { opacity: 0.9; transform: translateY(-6px); }
+    }
+    .orb-a { animation: floatSlow 7s ease-in-out infinite; }
+    .orb-b { animation: floatAlt 9s ease-in-out infinite; }
+    .scanner { animation: scanMove 5.5s linear infinite; }
+    .dot-pulse { transform-origin: 73px 54px; animation: pulseDot 1.8s ease-in-out infinite; }
+    .neon-line { stroke-dasharray: 360; animation: lineDraw 4.5s ease-in-out infinite; }
+    .orbit { transform-origin: 780px 135px; animation: orbitSpin 14s linear infinite; }
+    .orbit-rev { transform-origin: 780px 135px; animation: orbitSpin 22s linear infinite reverse; }
+    .sym1 { animation: fadeFloat 3.6s ease-in-out infinite; }
+    .sym2 { animation: fadeFloat 4.4s ease-in-out infinite 0.8s; }
+    .sym3 { animation: fadeFloat 5.0s ease-in-out infinite 1.4s; }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Background & Grid -->
+    <rect width="900" height="270" fill="url(#bgGrad)"/>
+    <rect width="900" height="270" fill="url(#grid)"/>
+
+    <!-- Ambient Animated Glow Orbs -->
+    <circle class="orb-a" cx="160" cy="60" r="180" fill="url(#orb1)"/>
+    <circle class="orb-b" cx="760" cy="210" r="210" fill="url(#orb2)"/>
+
+    <!-- Animated Laser Scan Sweep -->
+    <rect class="scanner" x="0" y="0" width="240" height="270" fill="url(#scanGrad)"/>
+
+    <!-- Animated Orbiting Rings on Right -->
+    <g opacity="0.85">
+      <circle cx="780" cy="135" r="76" stroke="#1f3a2e" stroke-width="1.2" stroke-dasharray="4 6"/>
+      <g class="orbit">
+        <circle cx="780" cy="135" r="56" stroke="#c8ff2e" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="35 20"/>
+        <circle cx="836" cy="135" r="4.5" fill="#c8ff2e"/>
+      </g>
+      <g class="orbit-rev">
+        <circle cx="780" cy="135" r="36" stroke="#5eead4" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="22 14"/>
+        <circle cx="744" cy="135" r="3.5" fill="#5eead4"/>
+      </g>
+      <text x="780" y="141" text-anchor="middle" fill="#c8ff2e" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="16" font-weight="700">&lt;/&gt;</text>
+    </g>
+
+    <!-- Floating Code Symbols -->
+    <text class="sym1" x="645" y="62" fill="#5eead4" font-family="monospace" font-size="13">{ AI }</text>
+    <text class="sym2" x="670" y="226" fill="#c8ff2e" font-family="monospace" font-size="13">0101 //</text>
+    <text class="sym3" x="848" y="54" fill="#c8ff2e" font-family="monospace" font-size="14">✦</text>
+
+    <!-- Status Pill -->
+    <rect x="56" y="40" width="248" height="28" rx="14" fill="#0d1f18" stroke="#1f3a2e" stroke-width="1"/>
+    <circle class="dot-pulse" cx="73" cy="54" r="4.5" fill="#c8ff2e"/>
+    <text x="88" y="58" fill="#5eead4" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">AVAILABLE FOR PROJECTS</text>
+
+    <!-- Main Name -->
+    <text x="56" y="126" fill="#f4f2eb" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.5">A S M Maghferat Takmim</text>
+
+    <!-- Animated Neon Underline -->
+    <line x1="56" y1="142" x2="416" y2="142" stroke="#1a2f26" stroke-width="2.5" stroke-linecap="round"/>
+    <line class="neon-line" x1="56" y1="142" x2="416" y2="142" stroke="url(#limeGrad)" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Subtitle -->
+    <text x="56" y="176" fill="#a7b5ae" font-family="'Segoe UI', system-ui, sans-serif" font-size="16.5" font-weight="500">
+      Full-Stack Developer  •  Web &amp; Mobile Architect  •  AI Engineer
+    </text>
+
+    <!-- Bottom Tag Pills -->
+    <g font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="600">
+      <rect x="56" y="200" width="112" height="28" rx="7" fill="#0d1f18" stroke="#c8ff2e" stroke-opacity="0.45"/>
+      <text x="112" y="218" text-anchor="middle" fill="#c8ff2e">4+ YRS EXP</text>
+
+      <rect x="178" y="200" width="144" height="28" rx="7" fill="#0d1f18" stroke="#5eead4" stroke-opacity="0.45"/>
+      <text x="250" y="218" text-anchor="middle" fill="#5eead4">NEXT.JS &amp; RN</text>
+
+      <rect x="332" y="200" width="150" height="28" rx="7" fill="#0d1f18" stroke="#c8ff2e" stroke-opacity="0.45"/>
+      <text x="407" y="218" text-anchor="middle" fill="#c8ff2e">GEMINI &amp; LLMs</text>
+
+      <rect x="492" y="200" width="140" height="28" rx="7" fill="#0d1f18" stroke="#5eead4" stroke-opacity="0.45"/>
+      <text x="562" y="218" text-anchor="middle" fill="#5eead4">BANGLADESH</text>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="1.5" y="1.5" width="897" height="267" rx="18" stroke="url(#limeGrad)" stroke-opacity="0.45" stroke-width="1.5"/>
+</svg>
